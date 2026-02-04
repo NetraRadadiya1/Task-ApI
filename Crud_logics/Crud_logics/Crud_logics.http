@@ -1,0 +1,6 @@
+@Crud_logics_HostAddress = http://localhost:5037
+
+GET {{Crud_logics_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
